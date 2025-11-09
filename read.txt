@@ -1,0 +1,16 @@
+### 🧹ล้าง container, image, และ cache เก่า
+docker-compose down -v
+docker system prune -af --volumes
+
+### สร้าง image
+docker-compose build --no-cache
+
+### รัน container
+docker-compose up -d
+
+### ตรวจสอบ container
+docker ps
+
+### เข้าไปใน container
+
+

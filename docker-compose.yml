@@ -1,0 +1,17 @@
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:5173"
+    working_dir: /app
+    environment:
+      - NODE_ENV=development
+    command: npx vite --host
+    depends_on:
+      - backend
+
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    command: python app.py

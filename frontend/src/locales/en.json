@@ -1,0 +1,22 @@
+{
+  "sign": {
+    "sign_in": "Login",
+    "sign_up": "Register",
+    "msg_sign_up": "Don’t have an account yet ?",
+    "msg_sign_in": "Already have an account ?",
+    "forget_password": "forget password ?",
+    "password": "password",
+    "confirm_password": "confirm password"
+  },
+  "email": "email",
+  "name": "name",
+  "register success": "Register success",
+  "register failed": "Register failed",
+  "incomplete information": "Incomplete information.",
+  "passwords don't match": "Passwords don't match.",
+  "email already exists": "Email already exists.",
+  "error": {
+    "network": "Unable connect to server.",
+    "check email": "Cannot verify the email."
+  }
+}

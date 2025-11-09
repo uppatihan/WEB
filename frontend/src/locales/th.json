@@ -1,0 +1,22 @@
+{
+  "sign": {
+    "sign_in": "เข้าสู่ระบบ",
+    "sign_up": "สมัครสมาชิก",
+    "msg_sign_up": "ยังไม่มีบัญชีใช่หรือไม่ ?",
+    "msg_sign_in": "มีบัญชีอยู่แล้วใช่ไหม ?",
+    "forget_password": "ลืมรหัสผ่าน ?",
+    "password": "รหัสผ่าน",
+    "confirm_password": "ยืนยันรหัสผ่าน"
+  },
+  "email": "อีเมล",
+  "name": "ชื่อผู้ใช้งาน",
+  "register success": "สมัครสมาชิกสำเร็จ",
+  "register failed": "สมัครสมาชิกไม่สำเร็จ",
+  "incomplete information": "กรุณากรอกข้อมูลให้ครบถ้วน",
+  "passwords don't match": "รหัสผ่านไม่ตรงกัน",
+  "email already exists": "อีเมลถูกใช้แล้ว",
+  "error": {
+    "network": "ไม่สามารถเชื่อมต่อกับเซิร์ฟเวอร์ได้",
+    "email check": "ระบบไม่สามารถตรวจสอบอีเมลได้"
+  }
+}
